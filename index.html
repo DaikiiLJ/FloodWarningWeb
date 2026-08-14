@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marilao Flood Alert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌊 Marilao Flood Monitoring</h1>
+  <p>Click the button to check water level.</p>
+  <button type="button" onclick="checkWaterLevel()">Check Water Level</button>
+  <button type="button" class="clear-btn" onclick="clearHistory()">Clear Previous Records</button>
+  <div id="status" aria-live="polite"></div>
+
+  <div class="history-box">
+    <h2>Previous Records</h2>
+    <ul id="history"></ul>
+  </div>
+
+  <footer>
+    <p>Thank u for visiting the website</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
